@@ -1,6 +1,6 @@
 module github.com/fvbommel/custom-caddy
 
-go 1.27.3
+go 1.27.5
 
 require (
 	github.com/WeidiDeng/caddy-cloudflare-ip v0.0.0-20231130002422-f53b62aa13cb
